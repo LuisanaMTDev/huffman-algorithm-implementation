@@ -1,7 +1,7 @@
-use anyhow::{bail, Error as AnyhowError};
+use anyhow::{Error as AnyhowError, bail};
 use clap::Parser;
 
-use huff::{Args, Frequency, HuffError, Frequencies};
+use huff::{Args, Frequencies, Frequency, HuffError};
 
 fn main() -> Result<(), AnyhowError> {
     let args = Args::parse();
